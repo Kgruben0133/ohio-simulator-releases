@@ -18,7 +18,15 @@ The builds are unsigned. Download from this release page and check the SHA-256 f
 
 ## Bring friends
 
-Everyone should run the same version. Choose **Host a yard**, pick a name and an optional game-only code, then **Start playing**. Friends choose **Join friends** and enter the host’s reachable IPv4 address, UDP port (default 47835) and code. This is direct multiplayer. It works on a shared network with a reachable host. There is no matchmaking, relay or automatic internet connection setup. The yard ends when the playing host leaves.
+Everyone should update to **v0.3.0 or later** with the launcher. There’s no IP address to share and no port forwarding.
+
+1. Choose **Host a yard**, name it and select **Open yard & get code**.
+2. Select **Copy code**, send it privately to up to nine friends, then choose **Enter yard**. To see the code again press **Esc** or the Xbox **Menu** button.
+3. Friends choose **Join friends → Paste → Join yard**. They can also type the eight characters. Lowercase works with or without the dash.
+
+Anyone with the code can join while there’s space. Keep the host in the yard. When the host leaves, the session ends and the code expires. Hosting again creates a new code.
+
+Online play sends game traffic, including any text or voice chat, through a relay. The first connection can take a moment. If the service is unavailable, try again later or choose **Play offline**. Friends on the same trusted network can use **Host on LAN instead** and **Direct IP / LAN**.
 
 ## Xbox controller
 
