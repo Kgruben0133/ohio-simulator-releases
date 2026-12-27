@@ -8,7 +8,7 @@ Hang out on County Road 74, play cards in the house, take a boat out on Briar La
 
 **[Download the launcher](https://github.com/Kgruben0133/ohio-simulator-releases/releases/latest/download/Ohio-Simulator-Launcher.exe)** · [Full game ZIP](https://github.com/Kgruben0133/ohio-simulator-releases/releases/latest/download/Ohio-Simulator-Windows-x64.zip) · [Release notes and checksums](https://github.com/Kgruben0133/ohio-simulator-releases/releases/latest)
 
-1. Run **Ohio-Simulator-Launcher.exe** on a Windows 10 or 11 x64 PC with .NET Framework 4.8 and a DirectX 11 graphics device. Allow about 3 GB of free space for a fresh installation.
+1. Run **Ohio-Simulator-Launcher.exe** on a Windows 10 or 11 x64 PC with .NET Framework 4.8 and a DirectX 11 graphics device. Allow about 4 GB of free space for a fresh installation.
 2. Choose **Download game**. The launcher checks each file, then offers **Play Ohio Simulator**. Open the launcher again for updates. It keeps your previous build during an update. Choose **Options** to check installed files or use your saved picture preset.
 3. Choose **Play offline** or join friends. No GitHub account, Unity editor or subscription is required.
 
@@ -16,9 +16,15 @@ Prefer the full ZIP? Extract the entire archive, keep its folders together and o
 
 The builds are unsigned. Download from this release page and check the SHA-256 files if you want to verify a download.
 
+## County Road 74 • v0.5.0
+
+Meet at **Lost Acres** for a romp through the corn, take a shortcut through the swamp or see if you can get five drivers to stack their vehicles. The **Bad Ideas** board in the pole barn tracks seven optional stunts. After a reset, read the awards on your phone and find a copy of the **Briar Bugle**.
+
+Press **I** for the phone. Try **Camera** for a selfie, **Cameras** for a group shot or **Messages** to share a photo. **F1** opens the map and all 107 stops.
+
 ## Bring friends
 
-Everyone should update to **v0.3.0 or later** with the launcher. There’s no IP address to share and no port forwarding.
+Everyone joining a yard needs the same version. Reopen the launcher to update to **v0.5.0**. There’s no IP address to share and no port forwarding.
 
 1. Choose **Host a yard**, name it and select **Open yard & get code**.
 2. Select **Copy code**, send it privately to up to nine friends, then choose **Enter yard**. To see the code again press **Esc** or the Xbox **Menu** button.
